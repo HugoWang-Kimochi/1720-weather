@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather | Utah National Parks<</title>
+
+    <!-- STYLESHEETS -->
+    <link rel="stylesheet" href="styles/normalize.css" />
+    <link rel="stylesheet" href="styles/small.css" />
+    <link rel="stylesheet" href="styles/larger.css" />
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- OPEN GRAPH TAGS -->
+    <meta property="og:title" content="Utah National Parks Weather" />
+    <meta
+      property="og:description"
+      content="Explore current weather conditions at Arches, Bryce Canyon, Zion, and Canyonlands National Parks."
+    />
+    <meta property="og:image" content="https://hugowang-kimochi.github.io/1720-weather/images/opengraph.jpg" />
+    <meta property="og:url" content="https://hugowang-kimochi.github.io/1720-weather/" />
+    <meta property="og:logo" content="https://hugowang-kimochi.github.io/1720-weather/images/logo.svg" />
+    <meta property="og:type" content="website" />
+
+    <!-- FAV ICON LINKS-->
+    <link rel="icon" type="image/png" href="/1720-weather/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/1720-weather/favicon.svg" />
+    <link rel="shortcut icon" href="/1720-weather/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/1720-weather/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Weather" />
+    <link rel="manifest" href="/1720-weather/site.webmanifest" />
+
+    <!-- SCRIPTS -->
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/year.js" defer></script>
+    <script src="scripts/getWeather.js" type="module"></script>
+  </head>
+
+  <body>
+    <main>
+      <h1>Weather For</h1>
+      <h2 id="park-name"></h2>
+      <p class="park-label">National Park</p>
+
+      <p class="temperature-label">Current Temperature</p>
+      <div id="temperature"></div>
+
+      <div id="weather-info"></div>
+
+      <div class="park-buttons">
+        <button id="arches">
+          Arches
+          <span>National Park</span>
+        </button>
+
+        <button id="bryce">
+          Bryce Canyon
+          <span>National Park</span>
+        </button>
+
+        <button id="zion">
+          Zion
+          <span>National Park</span>
+        </button>
+
+        <button id="canyonlands">
+          Canyonlands
+          <span>National Park</span>
+        </button>
+      </div>
+    </main>
+  </body>
+</html>
